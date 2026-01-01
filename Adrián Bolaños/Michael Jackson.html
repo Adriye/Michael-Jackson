@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michael Jackson: El Rey del Pop</title>
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #111, #000);
+    color: #f2f2f2;
+    overflow-x: hidden;
+}
+
+/* ===== PARTÍCULAS DORADAS ===== */
+.particulas span {
+    position: fixed;
+    width: 6px;
+    height: 6px;
+    background: gold;
+    border-radius: 50%;
+    animation: flotar linear infinite;
+    opacity: 0.6;
+}
+
+@keyframes flotar {
+    from { transform: translateY(110vh); }
+    to { transform: translateY(-10vh); }
+}
+
+/* ===== SILUETA MJ ===== */
+.silueta-mj {
+    position: fixed;
+    bottom: 0;
+    left: -60px;
+    width: 320px;
+    height: 520px;
+    background: url("img/silueta-mj.png") no-repeat center;
+    background-size: contain;
+    opacity: 0.07;
+    pointer-events: none;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    color: gold;
+    font-size: 2.6em;
+    text-shadow: 0 0 15px gold, 0 0 30px rgba(255,215,0,0.6);
+    animation: brillo 3s infinite alternate;
+}
+
+@keyframes brillo {
+    from { text-shadow: 0 0 10px gold; }
+    to { text-shadow: 0 0 40px gold; }
+}
+
+/* ===== ATAJOS ===== */
+.atajos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.tarjeta {
+    width: 150px;
+    border: 1px solid #d4af37;
+    border-radius: 14px;
+    overflow: hidden;
+    text-decoration: none;
+    color: white;
+    background: #000;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(212,175,55,0.7);
+}
+
+.tarjeta span {
+    display: block;
+    padding: 10px;
+    font-weight: bold;
+    background: rgba(0,0,0,0.85);
+}
+
+.tarjeta .img {
+    width: 100%;
+    height: 90px;
+    background-color: #333;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/* ===== SECCIONES ===== */
+.personaje {
+    max-width: 950px;
+    margin: auto;
+    padding: 60px 25px;
+    animation: aparecer 1.3s ease;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(60px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    color: #d4af37;
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 6px;
+}
+
+.imagen-grande {
+    width: 100%;
+    height: 320px;
+    background: #222 center/cover;
+    border-radius: 18px;
+    margin-bottom: 30px;
+}
+
+/* ===== BOTÓN ARRIBA ===== */
+#volver {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    padding: 14px 18px;
+    border-radius: 50%;
+    font-size: 20px;
+    box-shadow: 0 0 20px rgba(255,215,0,0.8);
+}
+
+/* ===== IMÁGENES MINI ===== */
+.img-origenes { background-image: url("img/mini/origenes.jpg") }
+.img-thriller { background-image: url("img/mini/thriller.jpg"); }
+.img-bad { background-image: url("img/mini/bad.jpg")}
+.img-dangerous { background-image: url("img/mini/dangerous.jpg") }
+.img-history { background-image: url("img/mini/history.jpg")}
+.img-superbowl { background-image: url("img/mini/superbowl.jpg") }
+.img-impacto { background-image: url("img/mini/impacto.jpg") }
+.img-artistas { background-image: url("img/mini/artistas.jpg") }
+
+/* ===== IMÁGENES GRANDES ===== */
+.grande-origenes { background-image: url("img/grandes/origenes.jpg") }
+.grande-thriller { background-image: url("img/grandes/thriller.jpg") }
+.grande-bad { background-image: url("img/grandes/bad.jpg") }
+.grande-dangerous { background-image: url("img/grandes/dangerous.jpg") }
+.grande-history { background-image: url("img/grandes/history.jpg") }
+.grande-superbowl { background-image: url("img/grandes/superbowl.jpg") }
+.grande-impacto { background-image: url("img/grandes/impacto.jpg") }
+.grande-artistas { background-image: url("img/grandes/artistas.jpg") }
+</style>
+</head>
+
+<body id="arriba">
+
+<div class="particulas">
+<span style="left:10%;animation-duration:14s"></span>
+<span style="left:25%;animation-duration:18s"></span>
+<span style="left:40%;animation-duration:12s"></span>
+<span style="left:60%;animation-duration:20s"></span>
+<span style="left:75%;animation-duration:16s"></span>
+<span style="left:90%;animation-duration:22s"></span>
+</div>
+
+<div class="silueta-mj"></div>
+
+<header>
+<h1>Michael Jackson: El Rey del Pop</h1>
+
+<nav class="atajos">
+<a href="#origenes" class="tarjeta"><div class="img img-origenes"></div><span>Orígenes</span></a>
+<a href="#thriller" class="tarjeta"><div class="img img-thriller"></div><span>Thriller</span></a>
+<a href="#bad" class="tarjeta"><div class="img img-bad"></div><span>Bad</span></a>
+<a href="#dangerous" class="tarjeta"><div class="img img-dangerous"></div><span>Dangerous</span></a>
+<a href="#history" class="tarjeta"><div class="img img-history"></div><span>HIStory</span></a>
+<a href="#superbowl" class="tarjeta"><div class="img img-superbowl"></div><span>Super Bowl</span></a>
+<a href="#impacto" class="tarjeta"><div class="img img-impacto"></div><span>Impacto</span></a>
+<a href="#artistas" class="tarjeta"><div class="img img-artistas"></div><span>Artistas</span></a>
+</nav>
+</header>
+
+<main>
+
+<!-- ===== TEXTO ORIGINAL ===== -->
+
+<section class="personaje" id="origenes">
+<h2>Orígenes de Michael Jackson</h2>
+<p>Michael Joseph Jackson nació el 29 de agosto de 1958 en Gary, Indiana, Estados Unidos. Fue el octavo de diez hijos en la familia Jackson, una de las familias más influyentes en la música.</p>
+<p>Desde joven, Michael mostró un talento excepcional para la música y la danza. A los seis años, ya se unió al grupo musical familiar conocido como los Jackson 5, que rápidamente alcanzaron la fama en la Motown.</p>
+<p>El éxito de los Jackson 5 les permitió girar por todo el mundo, pero fue Michael quien, con el tiempo, se destacó como la estrella principal del grupo.</p>
+<p>Su voz, carisma y energía sobre el escenario lo diferenciaron desde muy pequeño, convirtiéndolo en un fenómeno infantil sin precedentes en la industria musical.</p>
+<br>
+<p>Con el paso de los años, Michael emprendió una exitosa carrera en solitario, donde comenzó a experimentar con diferentes estilos musicales, fusionando pop, rock, funk y soul.</p>
+<div class="imagen-grande grande-origenes"></div>
+</section>
+
+<section class="personaje" id="thriller">
+<h2>Ascenso a la Fama: Thriller</h2>
+<p>En 1982, Michael Jackson lanzó su álbum más icónico: <em>Thriller</em>. Este álbum cambió la historia de la música popular y lo catapultó a la fama mundial.</p>
+<p>Con éxitos como "Billie Jean", "Thriller" y "Beat It", Michael no solo rompió récords de ventas, sino que también redefinió la industria musical.</p>
+<p><em>Thriller</em> se mantuvo durante 37 semanas en el número uno de las listas de Billboard y es el álbum más vendido de la historia, con más de 66 millones de copias vendidas en todo el mundo.</p>
+<p>Este álbum permitió que la música pop rompiera barreras raciales y culturales, llegando a audiencias que antes estaban separadas por prejuicios sociales.</p>
+<br>
+<p>El videoclip de "Thriller", dirigido por John Landis, revolucionó el concepto de los videos musicales y se convirtió en una pieza clave de la cultura pop.</p>
+<div class="imagen-grande grande-thriller"></div>
+</section>
+
+<section class="personaje" id="bad">
+<h2>La Era Bad</h2>
+<p>En 1987, Michael Jackson lanzó <em>Bad</em>, su primer álbum con Epic Records. Aunque el éxito de <em>Bad</em> no superó el fenómeno de <em>Thriller</em>, aún alcanzó un gran impacto en la música y la cultura pop.</p>
+<p>El álbum incluyó éxitos como "Bad", "Smooth Criminal" y "Man in the Mirror". Cada uno de estos sencillos ayudó a consolidar la imagen de Michael como un artista innovador.</p>
+<p>Durante esta etapa, Michael perfeccionó su imagen artística y realizó una de las giras más exitosas de la década, el <em>Bad World Tour</em>.</p>
+<br>
+<p>Con <em>Bad</em>, Michael Jackson continuó siendo una de las figuras más importantes de la música, además de establecerse como un líder en la lucha contra la pobreza y la injusticia social.</p>
+<div class="imagen-grande grande-bad"></div>
+</section>
+
+<section class="personaje" id="dangerous">
+<h2>Dangerous: El Cambio de Estilo</h2>
+<p>En 1991, Michael lanzó <em>Dangerous</em>, un álbum que marcó un cambio en su estilo musical. Incorporó sonidos más orientados al New Jack Swing y la música electrónica.</p>
+<p>El éxito de canciones como "Black or White", "Remember the Time" y "In the Closet" consolidó a Jackson como una figura clave en la evolución de la música pop en los años 90.</p>
+<p>Este álbum reflejó una etapa más madura y experimental, tanto en lo musical como en los mensajes sociales de sus letras.</p>
+<br>
+<p>“Remember the Time” es considerado uno de sus mayores éxitos, no solo por su ritmo, sino también por su innovador video musical.</p>
+<div class="imagen-grande grande-dangerous"></div>
+</section>
+
+<section class="personaje" id="history">
+<h2>HIStory y los Últimos Años</h2>
+<p>En 1995, Michael lanzó <em>HIStory: Past, Present and Future, Book I</em>, un álbum que combinó grandes éxitos con nuevas canciones.</p>
+<p>Las nuevas canciones mostraron un tono más personal y defensivo, reflejando los conflictos que vivía en ese momento de su vida.</p>
+<br>
+<p>En 2001, lanzó <em>Invincible</em>, su último álbum de estudio, que incluyó colaboraciones con artistas y productores contemporáneos.</p>
+<div class="imagen-grande grande-history"></div>
+</section>
+
+<section class="personaje" id="superbowl">
+<h2>El Mítico Concierto del Super Bowl</h2>
+<p>En 1993, Michael Jackson protagonizó uno de los espectáculos más icónicos de la historia del Super Bowl durante el descanso del Super Bowl XXVII.</p>
+<p>Su aparición marcó un antes y un después en los shows de medio tiempo.</p>
+<p>Interpretó éxitos como "Jam", "Billie Jean", "Black or White" y "Heal the World".</p>
+<p>Este espectáculo fue visto por más de 130 millones de personas en todo el mundo.</p>
+<div class="imagen-grande grande-superbowl"></div>
+</section>
+
+<section class="personaje" id="impacto">
+<h2>Impacto Cultural y Humanitario</h2>
+<p>Michael Jackson no solo fue un artista musical, sino también un ícono cultural que influyó en la moda, el baile y el entretenimiento global.</p>
+<p>Fue conocido por su compromiso con causas humanitarias, donando millones de dólares a organizaciones benéficas y ayudando a niños en situación vulnerable.</p>
+<p>En 1985 coescribió la canción "We Are the World", destinada a recaudar fondos para combatir el hambre en África.</p>
+<br>
+<p>En 2009, Jackson estaba preparando su regreso con la serie de conciertos <em>This Is It</em>, pero falleció el 25 de junio de 2009.</p>
+<p>Su impacto cultural sigue siendo estudiado y reconocido décadas después de su fallecimiento.</p>
+<div class="imagen-grande grande-impacto"></div>
+</section>
+
+<section class="personaje" id="artistas">
+<h2>Artistas Inspirados por Michael Jackson</h2>
+<div class="imagen-grande grande-artistas"></div>
+<p>El legado de Michael Jackson ha dejado una huella profunda en una generación de artistas que lo consideran su mayor inspiración.</p>
+<p>Entre los artistas más influidos por Jackson, destacan:</p>
+<ul>
+<li><strong>Usher</strong></li> Usher ha mencionado varias veces la influencia de Michael Jackson en su música y baile. Su estilo y movimientos, especialmente en el escenario, tienen claras referencias al Rey del Pop.
+<li><strong>Justin Timberlake</strong></li> Justin ha reconocido a MJ como una de sus mayores inspiraciones, tanto en la música como en el estilo de performance. La influencia de Jackson se ve claramente en los vídeos y el baile de Timberlake.
+<li><strong>Beyoncé</strong></li> Beyoncé ha citado a Michael Jackson como uno de sus íconos más grandes, y su estilo de danza y presencia en el escenario están fuertemente inspirados por él.
+<li><strong>Chris Brown</strong></li> Uno de los artistas más cercanos a Michael en cuanto a estilo de baile y actitud. Chris Brown ha hablado en numerosas ocasiones sobre cómo MJ lo ha influido en su carrera, imitando sus movimientos más emblemáticos como el "moonwalk".
+<li><strong>The Weeknd</strong></li> The Weeknd ha mencionado que MJ es una de las mayores influencias en su estilo musical, especialmente en cuanto a su enfoque en la música pop y R&B.
+<li><strong>Ne-Yo</strong></li> Ne-Yo ha declarado que Michael Jackson fue su mayor inspiración en cuanto a la música y la danza, y ha mencionado a menudo la importancia de MJ en su carrera.
+<li><strong>Lady Gaga</strong></li> Aunque Lady Gaga tiene un estilo único, ha citado a Michael Jackson como una de las figuras más importantes en el arte del espectáculo y la innovación musical.
+<li><strong>Bruno Mars</strong></li> Bruno Mars ha sido comparado con MJ debido a su habilidad para fusionar el pop, R&B y el funk. En sus entrevistas, ha mencionado la gran admiración que siente por Michael Jackson.
+</li> </ul> <br> <p>Estos artistas, entre muchos otros, han seguido el legado de Michael Jackson, manteniendo viva su influencia en la música y la cultura popular. Su estilo, innovación y pasión siguen siendo un modelo a seguir para nuevas generaciones de artistas.</p>
+</ul>
+</section>
+<section class="personaje" id="fuentes">
+<h2>Fuentes de Información</h2>
+<ul>
+<li>Biography.com – Michael Jackson</li>
+<li>History.com – Super Bowl XXVII</li>
+<li>Billboard – Discografía de Michael Jackson</li>
+</ul>
+</section>
+
+</main>
+
+<a href="#arriba" id="volver">↑</a>
+
+</body>
+</html>
+
